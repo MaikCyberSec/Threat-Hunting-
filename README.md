@@ -35,6 +35,9 @@ All queries are built for:
 
 ### Recent Additions
 
+**September 2026**
+- [Citrix NetScaler ADC & Gateway 0-Day RCE - Exposure & Pivot Hunt (CVE-2026-88771 & 88772)](<Citrix NetScaler ADC & Gateway 0-Day RCE - Exposure & Pivot Hunt (CVE-2026-88771 & 88772, September 2026)>)
+
 **August 2026**
 - [PoisonedRefresh - F5 BIG-IP Fileless PHP Web Shell Rootkit & Unix Socket Backdoor (CVE-2025-53521)](<PoisonedRefresh - F5 BIG-IP Fileless PHP Web Shell Rootkit & Unix Socket Backdoor (CVE-2025-53521, August 2026)>)
 - [Microsoft Exchange MRSProxy NTLM-Relay Auth Bypass - Exposure & Webshell Hunt (CVE-2026-62911)](<Microsoft Exchange MRSProxy NTLM-Relay Auth Bypass - Exposure & Webshell Hunt (CVE-2026-62911, August 2026)>)
