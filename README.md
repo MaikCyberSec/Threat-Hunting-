@@ -35,6 +35,9 @@ All queries are built for:
 
 ### Recent Additions
 
+**December 2026**
+- [NemesIIS - IIS & ASP.NET Pre-Auth RCE & machineKey Theft (CVE-2026-142748)](<NemesIIS - IIS & ASP.NET Pre-Auth RCE & machineKey Theft (CVE-2026-142748, December 2026)>)
+
 **September 2026**
 - [Citrix NetScaler ADC & Gateway 0-Day RCE - Exposure & Pivot Hunt (CVE-2026-88771 & 88772)](<Citrix NetScaler ADC & Gateway 0-Day RCE - Exposure & Pivot Hunt (CVE-2026-88771 & 88772, September 2026)>)
 
